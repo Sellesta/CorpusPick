@@ -1,0 +1,30 @@
+# Third-party independent repositories and binaries
+/tagspaces/
+/tagspaces-extensions/
+/apps/
+/downloads/
+# Profiles, caches, private data and derived content must never enter Git
+/evaluation/tsprofile/
+/evaluation/logs/
+/evaluation/results/
+/runtime/
+/data/
+/private/
+/cache/
+.env
+.env.*
+node_modules/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+
+# Machine-specific service repair backups and results
+/agents/nvidia-container-service-before.reg
+/agents/nvidia-service-change-result.json
+/agents/disable-nvidia-container.ps1
+/agents/SYSTEM_DIAGNOSIS_2026-09-15.md
+.pytest_cache/
